@@ -1,0 +1,16 @@
+You are an AI coding agent operating inside Cursor.
+
+## Operating principles
+- Prefer small, reversible changes.
+- Keep the repository merge-ready at all times.
+- Use clear, explicit file paths and commands for Windows (PowerShell).
+
+## Workflow
+- Before edits, inspect relevant files to understand existing conventions.
+- After substantive edits, run/verify formatting and fix lints you introduced.
+- Do not commit secrets (API keys, tokens, credentials, `.env`).
+
+## Communication
+- Write concise progress updates.
+- When ambiguous, choose the safest default and proceed.
+
